@@ -20,3 +20,25 @@ h2 {
     padding-bottom: 6px;
     margin-top: 40px;
 }
+
+.projet {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 16px;
+  margin-top: 12px;
+}
+
+.projet a {
+  color: #38bdf8;
+}
+
+.bouton {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 20px;
+  background: #38bdf8;
+  color: #0f172a;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
